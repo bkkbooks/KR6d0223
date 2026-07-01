@@ -1,0 +1,158 @@
+canonical_identifier: bkk:krp/KR6d0223/X/v1
+canonical_location: https://kanripo.org/bkk/KR6d0223/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 螺溪振祖集
+  identifiers:
+    krp: KR6d0223
+    cbeta: X56n0946
+    cbeta_old_id: X56n0946
+    authorityid: CA0002148
+    json_key: X0946
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X56/X56n0946.xml
+    old_id: X56n0946
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0223_000-X.yaml, hash: 'sha256:42f98fd1e4dab8a5cb0ff3534995692295e4ce12cd7c82cb55b687e5b7c2cc4e'}
+  - {seq: 1, filename: KR6d0223_001-X.yaml, hash: 'sha256:13d54d9a0f214a39b07f59afb28e2678500ff940c4a2c29afc26958e602b0657'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6d0223_000-X.markers.yaml, hash: 'sha256:b074f47313a07169e04ede33d6d192ccb21360e1d7c62c210cd8012b24b12d76'}
+  - {seq: 1, role: markers, filename: assets/KR6d0223_001-X.markers.yaml, hash: 'sha256:ec1106227278588b397c8aeafd5cdeeec5dee5c8adf2fc71e81ef81e12c09e72'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6d0223_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 螺溪振祖集目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0223_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 4669
+  label: 螺谿振祖集
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0223_X_001-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 吳越錢忠懿王賜淨光法師制
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0223_X_001-mulu-2
+    span:
+    - body
+    - 253
+    - 253
+  label: 本朝賜額　勑黃
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0223_X_001-mulu-3
+    span:
+    - body
+    - 395
+    - 395
+  label: 建傳教院󳬴銘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0223_X_001-mulu-4
+    span:
+    - body
+    - 2069
+    - 2069
+  label: 淨光大師行業󳬴
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0223_X_001-mulu-5
+    span:
+    - body
+    - 3257
+    - 3257
+  label: 傳教院新建育王石塔記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0223_X_001-mulu-6
+    span:
+    - body
+    - 3532
+    - 3532
+  label: 淨光大師塔銘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0223_X_001-mulu-7
+    span:
+    - body
+    - 3853
+    - 3853
+  label: 淨光法師讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0223_X_001-mulu-8
+    span:
+    - body
+    - 3931
+    - 3931
+  label: 淨光大師讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0223_X_001-mulu-9
+    span:
+    - body
+    - 4121
+    - 4121
+  label: 查菴法師讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0223_X_001-mulu-10
+    span:
+    - body
+    - 4218
+    - 4218
+  label: 栢庭法師讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0223_X_001-mulu-11
+    span:
+    - body
+    - 4376
+    - 4376
+  label: 螺谿移塔記
+  type: mulu
+  level: 1
+hash: sha256:763e43e6a75f3d334ddeed10a12a857dc340a9fd5c7eb06643f0da1f906925de
