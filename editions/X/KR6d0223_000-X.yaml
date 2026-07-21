@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR6d0223/x/v1/juan/0
 seq: 0
-front:
+body:
   text: 螺溪振祖集目錄吳越錢忠懿王賜淨光法師制三道本朝寺額建傳教院銘淨光法師行業傳教院建育王石塔記淨光法師塔銘丞相李公讚知府鄭公讚通慧僧統詩光仁文德大師詩查菴法師讚栢庭法師讚淨光法師移塔記
   hash: sha256:46cad6787d9c6c37e05368f342ab65297e0bf9b709c3c0e6545a195bbe3b2772
   markers:
   - {type: 其他, offset: 0, content: 螺溪振祖集目錄, id: KR6d0223_X_000-mulu-1, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 螺溪振祖集
   edition:
@@ -16,4 +13,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X56/X56n0946.xml
     old_id: X56n0946
-hash: sha256:42f98fd1e4dab8a5cb0ff3534995692295e4ce12cd7c82cb55b687e5b7c2cc4e
+hash: sha256:e3e8db6938c1f94bc7b1c9b756c7bef8ef0e8d59a9faae7add9aec9a6cbd9020

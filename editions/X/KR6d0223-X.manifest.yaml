@@ -19,17 +19,17 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6d0223_000-X.yaml, hash: 'sha256:42f98fd1e4dab8a5cb0ff3534995692295e4ce12cd7c82cb55b687e5b7c2cc4e'}
+  - {seq: 0, filename: KR6d0223_000-X.yaml, hash: 'sha256:e3e8db6938c1f94bc7b1c9b756c7bef8ef0e8d59a9faae7add9aec9a6cbd9020'}
   - {seq: 1, filename: KR6d0223_001-X.yaml, hash: 'sha256:13d54d9a0f214a39b07f59afb28e2678500ff940c4a2c29afc26958e602b0657'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0223_000-X.markers.yaml, hash: 'sha256:b074f47313a07169e04ede33d6d192ccb21360e1d7c62c210cd8012b24b12d76'}
+  - {seq: 0, role: markers, filename: assets/KR6d0223_000-X.markers.yaml, hash: 'sha256:1b009c1c6576b37a8e6439cf19338e5adb72d05d8322ff4f17a96498547c15bc'}
   - {seq: 1, role: markers, filename: assets/KR6d0223_001-X.markers.yaml, hash: 'sha256:ec1106227278588b397c8aeafd5cdeeec5dee5c8adf2fc71e81ef81e12c09e72'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6d0223_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 螺溪振祖集目錄
@@ -155,4 +155,4 @@ table_of_contents:
   label: 螺谿移塔記
   type: mulu
   level: 1
-hash: sha256:763e43e6a75f3d334ddeed10a12a857dc340a9fd5c7eb06643f0da1f906925de
+hash: sha256:3119be284ef9089165c6ce8e3312f437acbf865d3c0bc5dd5f8d72789f617e96
